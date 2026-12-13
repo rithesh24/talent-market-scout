@@ -1,0 +1,382 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "generated_at": "2026-12-12T17:27:01+00:00",
+  "summary": "The talent market for Software Engineers in Austin, Texas shows high demand with 42 relevant postings from 39 unique employers. Salary data is thin with only 4 postings disclosing pay figures. An external salary benchmark (not from these postings) is included under Recommendations.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "There are 42 relevant postings coming from 39 unique employers, demonstrating a distributed hiring landscape.",
+      "confidence": "High",
+      "supporting_postings": 42,
+      "evidence_key": "volume"
+    },
+    {
+      "dimension": "demand",
+      "finding": "Hiring activity is very fresh with 27 postings published in the last 7 days and a median age of 3.7 days.",
+      "confidence": "High",
+      "supporting_postings": 42,
+      "evidence_key": "recency"
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Salary data is thin with only 4 disclosed postings, showing a median annual salary of 142,600 USD.",
+      "confidence": "Low",
+      "supporting_postings": 4,
+      "evidence_key": "salary"
+    },
+    {
+      "dimension": "skills",
+      "finding": "Python is the most requested skill, appearing in 13 out of 31 skill-tagged postings.",
+      "confidence": "Medium",
+      "supporting_postings": 13,
+      "evidence_key": "skill:Python"
+    },
+    {
+      "dimension": "skills",
+      "finding": "React is also highly sought after, featured in 11 postings.",
+      "confidence": "Medium",
+      "supporting_postings": 11,
+      "evidence_key": "skill:React"
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "p25": null,
+      "median": 142600.0,
+      "p75": null,
+      "based_on_postings": 4,
+      "note": "Only 4 posting(s) disclose pay; no reliable band. See the external estimate below."
+    },
+    "lead_skills": [
+      "Python",
+      "React",
+      "Java",
+      "Git",
+      "C++",
+      "TypeScript"
+    ],
+    "salary_estimate": {
+      "currency": "USD",
+      "period": "year",
+      "low": 96086.86,
+      "median": 117148.43,
+      "high": 142826.55,
+      "sources": [
+        "Glassdoor"
+      ],
+      "sample_size": 15250,
+      "note": "External estimate for 'Software Engineer' in 'Austin, Texas' from Glassdoor (Glassdoor: 15,250 salaries, source confidence confident, updated 2026-10-08) via JSearch (base pay, annualised). NOT derived from the postings in this brief; use as a benchmark only."
+    }
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Many distinct employers posting recently for the same profile indicate strong competition for talent."
+  },
+  "market_stats": {
+    "postings_analysed": 43,
+    "relevant_postings": 42,
+    "irrelevant_dropped": 1,
+    "recency": {
+      "with_date": 42,
+      "posted_last_7_days": 27,
+      "posted_last_30_days": 42,
+      "median_age_days": 3.7
+    },
+    "unique_employers": 39,
+    "top_employers": [
+      {
+        "employer": "Charles Schwab",
+        "postings": 2
+      },
+      {
+        "employer": "Procore",
+        "postings": 2
+      },
+      {
+        "employer": "Nvidia",
+        "postings": 2
+      },
+      {
+        "employer": "Turing",
+        "postings": 1
+      },
+      {
+        "employer": "Amazon.com Services LLC",
+        "postings": 1
+      },
+      {
+        "employer": "Quantiq",
+        "postings": 1
+      },
+      {
+        "employer": "810 Visa Technology and Operations LLC",
+        "postings": 1
+      },
+      {
+        "employer": "Saragossa",
+        "postings": 1
+      }
+    ],
+    "top5_employer_share": 0.19,
+    "common_titles": [
+      {
+        "title": "Remote Software Engineer ($300/hr)",
+        "postings": 1
+      },
+      {
+        "title": "Senior Java Software Engineer",
+        "postings": 1
+      },
+      {
+        "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+        "postings": 1
+      },
+      {
+        "title": "Software Developer- New Graduate",
+        "postings": 1
+      },
+      {
+        "title": "Sr. Staff Software Engineer (Sr Consultant)",
+        "postings": 1
+      },
+      {
+        "title": "Lead Forward Deployed Engineer - AI Software - up to $200,000 Salary",
+        "postings": 1
+      }
+    ],
+    "seniority_mix": {
+      "senior": 25,
+      "mid": 9,
+      "lead": 4,
+      "junior": 2,
+      "unknown": 1,
+      "intern": 1
+    },
+    "contract_time": {
+      "unspecified": 42
+    },
+    "skills": {
+      "postings_with_skills": 31,
+      "top": [
+        {
+          "skill": "Python",
+          "postings": 13,
+          "share": 0.31
+        },
+        {
+          "skill": "React",
+          "postings": 11,
+          "share": 0.262
+        },
+        {
+          "skill": "Java",
+          "postings": 10,
+          "share": 0.238
+        },
+        {
+          "skill": "Git",
+          "postings": 9,
+          "share": 0.214
+        },
+        {
+          "skill": "C++",
+          "postings": 8,
+          "share": 0.19
+        },
+        {
+          "skill": "TypeScript",
+          "postings": 8,
+          "share": 0.19
+        },
+        {
+          "skill": "JavaScript",
+          "postings": 7,
+          "share": 0.167
+        },
+        {
+          "skill": "PostgreSQL",
+          "postings": 6,
+          "share": 0.143
+        },
+        {
+          "skill": "AWS",
+          "postings": 5,
+          "share": 0.119
+        },
+        {
+          "skill": "CI/CD",
+          "postings": 4,
+          "share": 0.095
+        },
+        {
+          "skill": "Rust",
+          "postings": 3,
+          "share": 0.071
+        },
+        {
+          "skill": "Spring Boot",
+          "postings": 3,
+          "share": 0.071
+        },
+        {
+          "skill": "APIs",
+          "postings": 3,
+          "share": 0.071
+        },
+        {
+          "skill": "Spring",
+          "postings": 3,
+          "share": 0.071
+        },
+        {
+          "skill": "Ruby on Rails",
+          "postings": 3,
+          "share": 0.071
+        }
+      ]
+    },
+    "salary": {
+      "currency": "USD",
+      "period": "year",
+      "disclosed_postings": 4,
+      "disclosure_share": 0.095,
+      "source_counts": {
+        "text": 4
+      },
+      "period_detected": {
+        "year": 3,
+        "hour": 1
+      },
+      "adzuna_predicted_only_excluded": 0,
+      "dropped_outliers": 0,
+      "median": 142600.0,
+      "used_in_band": 4
+    }
+  },
+  "sample_postings": [
+    {
+      "title": "Remote Software Engineer ($300/hr)",
+      "company": "Turing",
+      "location": "Anywhere",
+      "created": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.linkedin.com/jobs/view/remote-software-engineer-%24300-hr-at-turing-4499793784"
+    },
+    {
+      "title": "Senior Java Software Engineer",
+      "company": "Charles Schwab",
+      "location": "Austin, TX  (+1 other)",
+      "created": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.schwabjobs.com/job/austin/senior-java-software-engineer/33727/104495003904"
+    },
+    {
+      "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+      "company": "Amazon.com Services LLC",
+      "location": "Austin, TX",
+      "created": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.indeed.com/viewjob?jk=6f5e14879222e0ab"
+    },
+    {
+      "title": "Software Developer- New Graduate",
+      "company": "Quantiq",
+      "location": "Austin, TX",
+      "created": "2026-12-09T00:00:00.000Z",
+      "url": "https://www.indeed.com/viewjob?jk=b7db2378c7f946a6"
+    },
+    {
+      "title": "Sr. Staff Software Engineer (Sr Consultant)",
+      "company": "810 Visa Technology and Operations LLC",
+      "location": "Austin, TX",
+      "created": "2026-12-09T00:00:00.000Z",
+      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Sr-Staff-Software-Engineer--Sr-Consultant-_REF091231W"
+    },
+    {
+      "title": "Lead Forward Deployed Engineer - AI Software - up to $200,000 Salary",
+      "company": "Saragossa",
+      "location": "Austin, TX",
+      "created": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.linkedin.com/jobs/view/lead-forward-deployed-engineer-ai-software-up-to-%24200-000-salary-at-saragossa-4498764155"
+    },
+    {
+      "title": "Staff Software Engineer",
+      "company": "Procore",
+      "location": "Austin, TX",
+      "created": "2026-12-09T00:00:00.000Z",
+      "url": "https://careers.procore.com/jobs/staff-software-engineer-austin-texas-united-states-a7336ec6-0291-437e-bae3-02c16f8a1ae1"
+    },
+    {
+      "title": "Software Development Engineer II",
+      "company": "CLEAR - Corporate",
+      "location": "Austin, TX",
+      "created": "2026-12-09T00:00:00.000Z",
+      "url": "https://www.indeed.com/viewjob?jk=165c115eaa5ca19c"
+    },
+    {
+      "title": "Backend Software Engineer job at Self Lender in Austin, TX or US National",
+      "company": "Self Lender",
+      "location": "Anywhere",
+      "created": "2026-12-10T00:00:00.000Z",
+      "url": "https://remote.co/job-details/backend-software-engineer-b63e1685-7352-476d-9de2-5e1f648f12de"
+    },
+    {
+      "title": "Flight Software Engineer, Launch Vehicles",
+      "company": "Firefly Aerospace",
+      "location": "Cedar Park, TX",
+      "created": "2026-12-09T00:00:00.000Z",
+      "url": "https://www.linkedin.com/jobs/view/flight-software-engineer-launch-vehicles-at-firefly-aerospace-4498329809"
+    }
+  ],
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Which engineering discipline: software, civil, mechanical, or electrical?",
+        "answer": "Software engineer"
+      },
+      {
+        "question": "Which city or metro area in Texas?",
+        "answer": "Austin"
+      }
+    ],
+    "search_plan": {
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Software Programmer"
+      ],
+      "location": "Austin, TX",
+      "country_code": "us",
+      "max_days_old": 30,
+      "target_postings": 100,
+      "seniority_filter": null,
+      "rationale": "Targeting software engineering roles in Austin, Texas using common industry title variants for a comprehensive market brief."
+    },
+    "fetch_attempts": 1,
+    "postings_fetched": 77,
+    "postings_after_dedupe": 43,
+    "postings_analysed": 43,
+    "postings_relevant": 42,
+    "analysis_batches": 3,
+    "below_target": false,
+    "assumptions": [
+      "Interpreted request as 'Software Engineer' in 'Austin, Texas' after clarification.",
+      "No currency given; using USD, the currency of the job postings.",
+      "Attempt 1: 77 fetched, 43 unique, 43 with a matching title.",
+      "Too few postings disclose pay; added an external salary estimate (1 JSearch request(s)).",
+      "Assumption: Interpreted the location Austin, Texas strictly for local job postings.",
+      "Assumption: Used USD as the currency based on the job postings."
+    ],
+    "warnings": [],
+    "security_events": [
+      "Posting us-js-f013f17b249531c0 (IBM) contains instruction-like text ['use tool']; treated as data only.",
+      "Rejected LLM-extracted pay 129,430 for posting us-js-88a79d2f749ffd22: figure not found in its text."
+    ],
+    "jobs_provider": "jsearch",
+    "api_requests_used": 10,
+    "api_cache_hits": 0,
+    "api_requests_this_month": 100,
+    "llm_calls": 9
+  }
+}

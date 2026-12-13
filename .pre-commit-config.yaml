@@ -1,0 +1,10 @@
+# pip install pre-commit && pre-commit install   -> runs before every `git commit`
+repos:
+  - repo: local
+    hooks:
+      - id: secret-scan
+        name: secret scan
+        entry: python scripts/secret_scan.py
+        language: system
+        pass_filenames: false
+        always_run: true
