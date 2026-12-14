@@ -453,3 +453,7 @@ info.md             decision log: every design decision and live finding, with r
 * **Coverage:** 35 countries we can price in local currency; others get an honest "no data" brief.
 * **Paused runs live in memory** (`MemorySaver`): a paused run survives within one CLI session or
   Streamlit server, not a restart. Preferences persist in SQLite.
+
+
+
+**Live demo:** https://talent-market-scout-7byphfzqlusrjsyrccfocb.streamlit.app/
